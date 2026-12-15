@@ -181,6 +181,8 @@
     "$mol_charset_encode",
     "$mol_charset_buffer",
     "$mol_file_transaction",
+    "$node_modules_mol",
+    "$node_modules",
     "$bog_blitz_session",
     "$giper_baza_dict",
     "$giper_baza",
