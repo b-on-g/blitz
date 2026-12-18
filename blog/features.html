@@ -3563,6 +3563,10 @@ h6[mol_text_header] {
 	--mol_theme_back: oklch(83% 0.1 calc(var(--mol_theme_hue) + 180deg));
 	--mol_theme_card: oklch(98% 0.03 calc(var(--mol_theme_hue) + 180deg) / 0.25);
 }
+
+[mol_view_root] :is( [mol_string], [mol_textarea] ) {
+	font-size: 19px;
+}
 </style><style id="$mol_style_attach:bog/theme/auto/auto.view.css">.bog_theme_switching,
 .bog_theme_switching * {
 	transition: background-color 300ms ease, color 300ms ease, border-color 300ms ease, fill 300ms ease !important;
