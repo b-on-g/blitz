@@ -1,6 +1,6 @@
 {
   "name": "bog_blitz",
-  "version": "0.0.1",
+  "version": "0.0.20261221162158",
   "exports": {
     "node": {
       "import": "./node.mjs",
@@ -14,6 +14,10 @@
   "module": "./web.mjs",
   "browser": "./web.js",
   "types": "./web.d.ts",
+  "dependencies": {
+    "autoinstall": "*",
+    "jsdom": "*"
+  },
   "keywords": [
     "$bog_blitz",
     "$bog",
@@ -468,9 +472,5 @@
     "$bog_ui_router_path",
     "$bog_ui_router",
     "$bog_ui"
-  ],
-  "dependencies": {
-    "autoinstall": "*",
-    "jsdom": "*"
-  }
+  ]
 }
