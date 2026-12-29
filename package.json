@@ -1,6 +1,6 @@
 {
   "name": "bog_blitz",
-  "version": "0.0.20261228171959",
+  "version": "0.0.20261229152954",
   "exports": {
     "node": {
       "import": "./node.mjs",
